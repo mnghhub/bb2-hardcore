@@ -3,11 +3,8 @@
 An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 
 ## 🆕 New in v1.1
-- **Primal Kyogre:** Marlon and Champion Lance
-- **Primal Groudon:** Champion Iris (both battles)
-- **Crowned Zacian:** Iris, Lance, Red, Cynthia, Leon and Ghetsis
-- **Cynthia:** now uses **Mega Garchomp Z**
-- More legendaries: Mewtwo on Red, Arceus on Cynthia (Sinjoh Ruins)
+- **Primal** forms and **Crowned Zacian** in important battles
+- **Mega Garchomp Z** and more legendaries added to some major trainers
 - A new, nicer trainer plan page
 
 ## ⚔️ Harder trainers
@@ -53,4 +50,5 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 - This is an **early release with limited testing**. If it crashes, report the trainer's name, location and your emulator
 
 The zip also includes a **trainer plan** page listing the teams (spoilers). No ROMs are provided.
+
 
