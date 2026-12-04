@@ -2,11 +2,6 @@
 
 An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 
-## 🆕 New in v1.1
-- **Primal** forms and **Crowned Zacian** in important battles
-- **Mega Garchomp Z** and more legendaries added to some major trainers
-- A new, nicer trainer plan page
-
 ## ⚔️ Harder trainers
 - **850 new trainer teams**, up to 6 Pokémon each
 - Items (Choice Band/Specs/Scarf, Life Orb and more), natures, IVs, EVs and smarter AI
@@ -15,6 +10,7 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 - Themed teams such as Rain, Sun, Sand, Snow, Trick Room, hazards and explosions
 - **Mega Evolutions** now and then after Burgh
 - **Legendaries** from the Burgh stage; box legendaries and Primals later
+- **Primal** forms, **Crowned Zacian** and **Mega Garchomp Z** in important battles
 - Normal and Challenge Mode use the same Hardcore teams
 
 ## 🔁 Rebattles
@@ -34,7 +30,7 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 | 15 | 21 | 28 | 34 | 38 | 45 | 53 | 58 | 74 |
 
 ## 📥 How to install
-1. Download **BoundlessBlack2-v1.0.6-Hardcore-v1.1.zip** from [Releases](https://github.com/mnghhub/bb2-hardcore/releases) and unzip it
+1. Download **BoundlessBlack2-v1.0.6-Hardcore.zip** from [Releases](https://github.com/mnghhub/bb2-hardcore/releases) and unzip it
 2. Open **Delta Patcher**
 3. **Original file:** your own clean *Pokémon Black Version 2 (USA, Europe)* ROM
 4. **Patch file:** `Boundless Black 2 v1.0.6 Hardcore.xdelta`
@@ -50,5 +46,6 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 - This is an **early release with limited testing**. If it crashes, report the trainer's name, location and your emulator
 
 The zip also includes a **trainer plan** page listing the teams (spoilers). No ROMs are provided.
+
 
 
