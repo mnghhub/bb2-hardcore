@@ -12,6 +12,7 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 - **Legendaries** from the Burgh stage; box legendaries and Primals later
 - **Primal** forms, **Crowned Zacian** and **Mega Garchomp Z** in important battles
 - Normal and Challenge Mode use the same Hardcore teams
+- Your partners in team battles have stronger teams too
 
 ## 🔁 Rebattles
 - Talk to a beaten trainer to **fight them again**
@@ -20,6 +21,7 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 - Story fights (gym leaders, rivals, Elite Four) are not expected to be rematchable
 
 ## 🛠️ Other changes
+- **Teleport:** works like in newer games, with -6 priority, then you switch out
 - **Grassy Glide:** power raised from 55 to 70
 - **Protean / Libero:** activate on every move
 - **Ash-Greninja:** battle sprite shrunk to 90%
@@ -46,6 +48,7 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 - This is an **early release with limited testing**. If it crashes, report the trainer's name, location and your emulator
 
 The zip also includes a **trainer plan** page listing the teams (spoilers). No ROMs are provided.
+
 
 
 
