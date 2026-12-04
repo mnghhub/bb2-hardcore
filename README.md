@@ -2,6 +2,14 @@
 
 An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 
+## 🆕 New in v1.1
+- **Primal Kyogre:** Marlon and Champion Lance
+- **Primal Groudon:** Champion Iris (both battles)
+- **Crowned Zacian:** Iris, Lance, Red, Cynthia, Leon and Ghetsis
+- **Cynthia:** now uses **Mega Garchomp Z**
+- More legendaries: Mewtwo on Red, Arceus on Cynthia (Sinjoh Ruins)
+- A new, nicer trainer plan page
+
 ## ⚔️ Harder trainers
 - **850 new trainer teams**, up to 6 Pokémon each
 - Items (Choice Band/Specs/Scarf, Life Orb and more), natures, IVs, EVs and smarter AI
@@ -29,7 +37,7 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 | 15 | 21 | 28 | 34 | 38 | 45 | 53 | 58 | 74 |
 
 ## 📥 How to install
-1. Download **BoundlessBlack2-v1.0.6-Hardcore.zip** from [Releases](https://github.com/mnghhub/bb2-hardcore/releases) and unzip it
+1. Download **BoundlessBlack2-v1.0.6-Hardcore-v1.1.zip** from [Releases](https://github.com/mnghhub/bb2-hardcore/releases) and unzip it
 2. Open **Delta Patcher**
 3. **Original file:** your own clean *Pokémon Black Version 2 (USA, Europe)* ROM
 4. **Patch file:** `Boundless Black 2 v1.0.6 Hardcore.xdelta`
@@ -45,3 +53,4 @@ An unofficial **Hardcore** version of Pokémon Boundless Black 2 v1.0.6.
 - This is an **early release with limited testing**. If it crashes, report the trainer's name, location and your emulator
 
 The zip also includes a **trainer plan** page listing the teams (spoilers). No ROMs are provided.
+
